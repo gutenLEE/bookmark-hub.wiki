@@ -9,3 +9,7 @@ ref)
 ref)
   - [Authorizing OAuth Apps](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
   - [octokit/oauth-app docs](https://github.com/octokit/oauth-app.js/)
+
+### 2022.11.23
+- vs Code extension > Html preview
+  - shortcuts : run "cmd + shift + v"
