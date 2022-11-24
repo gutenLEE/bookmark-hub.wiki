@@ -13,3 +13,6 @@ ref)
 ### 2022.11.23
 - vs Code extension > Html preview
   - shortcuts : run "cmd + shift + v"
+
+### 2022.11.24
+- [docs/extensions/mv3/getstarted/](https://developer.chrome.com/docs/extensions/mv3/getstarted/)
