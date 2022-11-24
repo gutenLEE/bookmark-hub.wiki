@@ -17,4 +17,4 @@ ref)
 ### 2022.11.24
 - [docs/extensions/mv3/getstarted/](https://developer.chrome.com/docs/extensions/mv3/getstarted/)
 - ERROR) chrome extension Refused to execute inline script
-  - solution) [link](https://developer.chrome.com/docs/apps/contentSecurityPolicy/#relaxing), (link2)[https://web.dev/csp/]
+  - solution) [link](https://developer.chrome.com/docs/apps/contentSecurityPolicy/#relaxing), [link2](https://web.dev/csp/)
