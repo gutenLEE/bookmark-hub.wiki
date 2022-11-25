@@ -21,3 +21,4 @@ ref)
 
 ### 2022.11.25
 - [injection-targets](https://developer.chrome.com/docs/extensions/reference/scripting/#injection-targets)
+- [emotely-hosted-code](https://developer.chrome.com/docs/extensions/mv3/mv3-migration/#remotely-hosted-code)
