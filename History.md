@@ -18,3 +18,6 @@ ref)
 - [docs/extensions/mv3/getstarted/](https://developer.chrome.com/docs/extensions/mv3/getstarted/)
 - ERROR) chrome extension Refused to execute inline script
   - solution) [link](https://developer.chrome.com/docs/apps/contentSecurityPolicy/#relaxing), [link2](https://web.dev/csp/), [link3](https://content-security-policy.com/)
+
+### 2022.11.25
+- [injection-targets](https://developer.chrome.com/docs/extensions/reference/scripting/#injection-targets)
