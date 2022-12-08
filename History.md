@@ -29,5 +29,9 @@ ref)
   Content scripts are files that run in the context of web pages. 
   By using the standard DOM, they are able to read details of the web pages the browser visits, 
   make changes to them, and pass information to their parent extension.
+
+  Statically declared scripts are registered in the manifest under the "content_scripts" field. 
+  They can include JavaScript files, CSS files, or both. 
+  All auto-run content scripts must specify match patterns.
 ```
   
