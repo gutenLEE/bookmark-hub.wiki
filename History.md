@@ -24,6 +24,8 @@ ref)
 
 ### 2022.12.07
 - [remotely hosted code restrictions](https://developer.chrome.com/docs/extensions/mv3/mv3-migration/#remotely-hosted-code)
+
+### 2022.12.08
 - [content_scripts](https://developer.chrome.com/docs/extensions/mv3/content_scripts/)
   ```text
   Content scripts are files that run in the context of web pages. 
