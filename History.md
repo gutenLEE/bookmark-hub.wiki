@@ -24,4 +24,10 @@ ref)
 
 ### 2022.12.07
 - [remotely hosted code restrictions](https://developer.chrome.com/docs/extensions/mv3/mv3-migration/#remotely-hosted-code)
+- [content_scripts](https://developer.chrome.com/docs/extensions/mv3/content_scripts/)
+  ```text
+  Content scripts are files that run in the context of web pages. 
+  By using the standard DOM, they are able to read details of the web pages the browser visits, 
+  make changes to them, and pass information to their parent extension.
+```
   
